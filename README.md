@@ -5,6 +5,6 @@ This is a project that analyses the Kenya hospital Records to identify disease p
 -Microsoft excel
 -GitHub
 -Git
-##Challenges
+## Challenges
 -Inconsistent patient data
 -Redundancy and dependancies
